@@ -1,0 +1,27 @@
+# This Already Exists - Don't Rebuild It
+
+> Execution-grounded Python/PyPI capability-reuse research lab testing whether coding systems can discover, verify compatibility for, compose, and execute existing package operations with auditable execution receipts.
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/this-already-exists-dont-rebuild-it/blob/main/README.md
+- Agent Instructions: https://github.com/Amarel-Taylor-Scott/this-already-exists-dont-rebuild-it/blob/main/AGENTS.md
+- Architecture: https://github.com/Amarel-Taylor-Scott/this-already-exists-dont-rebuild-it/blob/main/docs/architecture.md
+- Research Landscape: https://github.com/Amarel-Taylor-Scott/this-already-exists-dont-rebuild-it/blob/main/docs/research_landscape.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/this-already-exists-dont-rebuild-it/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/this-already-exists-dont-rebuild-it/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## CLI Entry Points
+
+- `reuse-code doctor`
+- `reuse-code ingest-installed --package <pkg>`
+- `reuse-code benchmark-retrieval`
+- `reuse-code design-experiments --strategy mixed_screen --max-experiments 200 --budget smoke`
+- `reuse-code run-seed`
+
+## Licensing and Calibration Notes
+
+- Licensing status: no repository license has been selected yet; upstream package records retain their own license evidence.
+- Calibration: pairs execution-grounded evidence tiers with continuous `0-100` analog confidence scoring (`70%` default usable confidence floor) and explicit abstention when compatibility or evidence falls short.
+- Local Multi-Silo Org Brain generator: https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
