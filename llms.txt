@@ -24,4 +24,4 @@
 - Licensing status: no repository license has been selected yet; upstream package records retain their own license evidence.
 - Calibration: pairs execution-grounded evidence tiers with continuous `0-100` analog confidence scoring (`70%` default usable confidence floor) and explicit abstention when compatibility or evidence falls short.
 - Local Multi-Silo Org Brain generator: https://github.com/Amarel-Taylor-Scott/org-brain-generator
-- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

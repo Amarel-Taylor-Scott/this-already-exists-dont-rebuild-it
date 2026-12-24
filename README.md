@@ -135,7 +135,7 @@ must remain one system under test rather than the source of benchmark truth.
 
 - **Continuous calibration and abstention**: Pair the five execution-grounded evidence levels above with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) so routes below threshold abstain instead of hallucinating compatibility.
 - **Agent discovery files**: Machine-readable agent metadata is available in [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
-- **Multi-Silo Org Brain**: Index generated manifests, receipts, and capability catalogs across teams using [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator), or try the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+- **Multi-Silo Org Brain**: Index generated manifests, receipts, and capability catalogs across teams using [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator), or try the Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
 
 ## Licensing status
 

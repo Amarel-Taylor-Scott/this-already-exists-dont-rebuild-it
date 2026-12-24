@@ -31,4 +31,4 @@ uv run pytest
 
 - Pair deterministic compatibility checks and execution receipts with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when deciding whether to reuse an operation or abstain.
 - Keep observed package representations separate from versioned derived labels and organize cross-repo research artifacts in a Multi-Silo Org Brain via [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator).
-- Free hosted Multi-Silo Org Brain and 0-100 Org Grader: https://teleionlabs.com/ and https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
